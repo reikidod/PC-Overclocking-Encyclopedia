@@ -21,8 +21,8 @@
 | <a id="qvl"></a>**QVL** | Qualified Vendor List | Список модулей/компонентов, проверенных производителем материнской платы. Отсутствие модели в QVL само по себе не доказывает несовместимость. |
 | <a id="imc"></a>**IMC** | Integrated Memory Controller | Встроенный контроллер памяти, находящийся в процессоре и управляющий обменом с DRAM. |
 | <a id="ram"></a>**RAM** | Random-Access Memory | Оперативная память с произвольным доступом. |
-| <a id="1dpc-2dpc"></a>**1DPC / 2DPC** | One / Two DIMMs Per Channel | Один или два модуля DIMM на канал памяти. Это число модулей на канал, а не число рангов. |
-| <a id="1r-2r"></a>**1R / 2R** | Single Rank / Dual Rank | Одноранговый / двухранговый модуль. Rank — логическая группа микросхем, работающая как единая ширина канала данных. |
+| <a id="1dpc-2dpc"></a>**1DPC / 2DPC** | <a id="1dpc"></a> <a id="2dpc"></a> One / Two DIMMs Per Channel | Один или два модуля DIMM на канал памяти. Это число модулей на канал, а не число рангов. |
+| <a id="1r-2r"></a>**1R / 2R** | <a id="1r"></a> <a id="2r"></a> Single Rank / Dual Rank | Одноранговый / двухранговый модуль. Rank — логическая группа микросхем, работающая как единая ширина канала данных. |
 
 ### Частоты, напряжения и параметры Ryzen
 
@@ -47,7 +47,7 @@
 
 | Обозначение | Полная форма / происхождение | Перевод и значение |
 |---|---|---|
-| <a id="tcl-cl"></a>**tCL / CL** | CAS Latency | Задержка от команды READ до появления данных; один из первичных таймингов. |
+| <a id="tcl-cl"></a>**tCL / CL** | <a id="tcl"></a> <a id="cl"></a> CAS Latency | Задержка от команды READ до появления данных; один из первичных таймингов. |
 | <a id="trcdrd"></a>**tRCDRD** | RAS-to-CAS Delay, Read | Интервал от активации строки до команды чтения. |
 | <a id="trcdwr"></a>**tRCDWR** | RAS-to-CAS Delay, Write | Интервал от активации строки до команды записи. |
 | <a id="trp"></a>**tRP** | Row Precharge Time | Время предварительного заряда/закрытия строки перед следующей активацией. |
@@ -55,12 +55,12 @@
 | <a id="trc"></a>**tRC** | Row Cycle Time | Полный цикл строки: интервал между последовательными активациями одной и той же строки банка. |
 | <a id="trfc"></a>**tRFC** | Refresh Cycle Time | Время, необходимое для выполнения операции обновления DRAM. |
 | <a id="trefi"></a>**tREFI** | Refresh Interval | Интервал между командами обновления памяти. |
-| <a id="trrds-trrdl"></a>**tRRDS / tRRDL** | Row-to-Row Delay, Short / Long | Минимальный интервал между активациями разных банков; короткий/длинный вариант. |
+| <a id="trrds-trrdl"></a>**tRRDS / tRRDL** | <a id="trrds"></a> <a id="trrdl"></a> Row-to-Row Delay, Short / Long | Минимальный интервал между активациями разных банков; короткий/длинный вариант. |
 | <a id="tfaw"></a>**tFAW** | Four Activate Window | Окно, ограничивающее число команд ACT за заданный интервал. |
-| <a id="twtrs-twtrl"></a>**tWTRS / tWTRL** | Write-to-Read Delay, Short / Long | Интервал от записи до последующего чтения; короткий/длинный вариант. |
+| <a id="twtrs-twtrl"></a>**tWTRS / tWTRL** | <a id="twtrs"></a> <a id="twtrl"></a> Write-to-Read Delay, Short / Long | Интервал от записи до последующего чтения; короткий/длинный вариант. |
 | <a id="twr"></a>**tWR** | Write Recovery Time | Время восстановления после записи до закрытия строки. |
 | <a id="trtp"></a>**tRTP** | Read to Precharge Time | Минимальный интервал от чтения до предварительного заряда строки. |
-| <a id="trdrdscl-twrwrscl"></a>**tRDRDSCL / tWRWRSCL** | Read-to-Read / Write-to-Write Same Chip Select Latency | Третичные задержки между соответствующими последовательными операциями чтения или записи. |
+| <a id="trdrdscl-twrwrscl"></a>**tRDRDSCL / tWRWRSCL** | <a id="trdrdscl"></a> <a id="twrwrscl"></a> Read-to-Read / Write-to-Write Same Chip Select Latency | Третичные задержки между соответствующими последовательными операциями чтения или записи. |
 | <a id="gdm"></a>**GDM** | Gear Down Mode | Режим AMD, упрощающий работу командного интерфейса памяти и влияющий на допустимые значения Command Rate и таймингов. |
 | <a id="cr"></a>**CR** | Command Rate | Command Rate — число тактов, отводимых на выдачу команды; обычно встречаются 1T и 2T. |
 | <a id="scl"></a>**SCL** | Same Chip Select Latency | Группа третичных задержек между операциями с одним и тем же сигналом выбора микросхемы. |
@@ -68,7 +68,7 @@
 | <a id="rttnom-rttpark"></a>**RttNom / RttPark** | Nominal / Park Termination Resistance | Номинальное сопротивление терминации и сопротивление терминации в состоянии Park. |
 | <a id="procodt"></a>**ProcODT** | Processor On-Die Termination | Параметр терминации со стороны процессора/контроллера памяти. |
 | <a id="rzq"></a>**RZQ** | Calibration Reference Resistor | Опорное сопротивление калибровки, от которого задаются некоторые значения ODT. |
-| <a id="ca-ctl-clk-dq"></a>**CA / CTL / CLK / DQ** | Command-Address / Control / Clock / Data | Группы сигналов команд/адреса, управления, тактирования и данных. |
+| <a id="ca-ctl-clk-dq"></a>**CA / CTL / CLK / DQ** | <a id="ca"></a> <a id="ctl"></a> <a id="clk"></a> <a id="dq"></a> Command-Address / Control / Clock / Data | Группы сигналов команд/адреса, управления, тактирования и данных. |
 
 ### Windows, измерения и диагностика
 
