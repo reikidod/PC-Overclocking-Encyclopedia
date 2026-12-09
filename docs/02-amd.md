@@ -6,7 +6,7 @@
 
 ### AM4 (Zen 2 / Zen 3)
 
-профильные источники называет синхронный режим 1:1:1 — MCLK = UCLK = FCLK — предпочтительным для AM4. Для Ryzen 5000 в нём приведён диапазон FCLK 1867–1900 МГц (DDR4-3733–3800). Также описана возможная «дыра FCLK»: система может не стартовать на одном значении, но работать на соседнем.
+На AM4 часто стремятся к синхронному режиму 1:1:1 — MCLK = UCLK = FCLK. Достижимая частота FCLK зависит от экземпляра CPU, платы, BIOS и числа модулей; отдельные значения могут не проходить тренировку, тогда как соседние работают. См. [AMD Ryzen Master User Guide](https://docs.amd.com/r/en-US/68886-ryzen-master-user-guide/CPU?contentId=ZHHNpH3fA9FExEEipQ4tgQ) и [Corsair Ryzen 3000 Memory Overclocking Guide](https://downloads.corsair.com/Files/Memory/Ryzen3000_MemoryOverclockingGuide_v2.pdf).
 
 ### AM5 (Zen 4 / Zen 5)
 
