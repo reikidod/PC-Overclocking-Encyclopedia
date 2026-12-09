@@ -5,13 +5,13 @@
 | Параметр | MSI Click BIOS 5 | ASUS UEFI BIOS | Gigabyte Easy / Advanced | ASRock UEFI |
 |---|---|---|---|---|
 | PBO / Curve Optimizer | OC → Advanced CPU Configuration → AMD Overclocking | Ai Tweaker → Precision Boost Overdrive | Tweaker → AMD Overclocking → PBO | Advanced → AMD Overclocking → PBO |
-| LLC | DigitALL Power: Mode 1 (макс.) → Mode 8 (мин.); исходный оптимум Mode 4–5 | DIGI+ VRM: Level 7/8 (макс.) → Level 1 (мин.); исходный оптимум Level 4–5 | Advanced Voltage: Extreme / Turbo → High → Medium → Low | OC Tweaker → Voltage: Level 1 (макс.) → Level 5 (мин.); исходный оптимум Level 2–3 |
+| LLC | DigitALL Power: Mode 1 (макс.) → Mode 8 (мин.); примерный ориентир Mode 4–5 | DIGI+ VRM: Level 7/8 (макс.) → Level 1 (мин.); примерный ориентир Level 4–5 | Advanced Voltage: Extreme / Turbo → High → Medium → Low | OC Tweaker → Voltage: Level 1 (макс.) → Level 5 (мин.); примерный ориентир Level 2–3 |
 | CPPC / Preferred Cores | OC → Advanced CPU Configuration → AMD CBS → CPU Common Options | Advanced → AMD CBS → CPU Common Options | Settings → AMD CBS → CPU Common Options | Advanced → AMD CBS → CPU Common Options |
 | Gear Down Mode / RTT | OC → Advanced DRAM Configuration | Ai Tweaker → DRAM Timing Control | Tweaker → Advanced Memory Settings | OC Tweaker → DRAM Timing Configuration |
 
 ## Дублирование AMD Overclocking
 
-профильные источники предупреждает: на платах ASUS и Gigabyte настройки PBO могут присутствовать как в основном разделе разгона платы, так и в инженерном разделе Settings → AMD Overclocking. Автор профильных источников рекомендует вводить значения только в одном меню, а второе оставлять Auto, чтобы избежать конфликтов.
+На некоторых платах ASUS и Gigabyte настройки PBO могут отображаться в основном разделе разгона и в меню Settings → AMD Overclocking. Не задавайте противоречащие друг другу значения: сверьтесь с руководством конкретной платы и документацией AMD. См. [AMD Ryzen Master User Guide](https://docs.amd.com/r/en-US/68886-ryzen-master-user-guide/CPU?contentId=ZHHNpH3fA9FExEEipQ4tgQ).
 
 Перед применением:
 - проверьте руководство к точной модели платы;
