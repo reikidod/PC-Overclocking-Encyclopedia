@@ -746,7 +746,7 @@ ISR — короткая часть обработки аппаратного п
 
 ## 9.8. Источники изображений и условия использования
 
-- MemTestHelper DDR4 OC Guide: [исходное руководство и папка Images](https://github.com/integralfx/MemTestHelper/tree/oc-guide/Images).
+- MemTestHelper DDR4 OC Guide: [руководство сообщества и папка Images](https://github.com/integralfx/MemTestHelper/tree/oc-guide/Images).
 - RAMGuide: [Advanced PCB DDR4](https://github.com/RAMGuide/TheRamGuide-WIP-/blob/main/Advanced%20PCB%20DDR4.md) и [Advanced Timings](https://github.com/RAMGuide/TheRamGuide-WIP-/blob/main/Advanced%20Timings.md).
 - PC-Tuning: [репозиторий и папка assets/images](https://github.com/valleyofdoom/PC-Tuning/tree/main/assets/images).
 
