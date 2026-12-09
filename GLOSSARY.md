@@ -65,7 +65,7 @@
 | <a id="cr"></a>**CR** | Command Rate | Command Rate — число тактов, отводимых на выдачу команды; обычно встречаются 1T и 2T. |
 | <a id="scl"></a>**SCL** | Same Chip Select Latency | Группа третичных задержек между операциями с одним и тем же сигналом выбора микросхемы. |
 | <a id="odt"></a>**ODT** | On-Die Termination | Встроенная терминация сигнальных линий внутри микросхем памяти. |
-| <a id="rttnom-rttpark"></a>**RttNom / RttPark** | Nominal / Park Termination Resistance | Номинальное сопротивление терминации и сопротивление терминации в состоянии Park. |
+| <a id="rttnom-rttpark"></a>**RttNom / RttPark** | <a id="rttnom"></a> <a id="rttpark"></a> Nominal / Park Termination Resistance | Номинальное сопротивление терминации и сопротивление терминации в состоянии Park. |
 | <a id="procodt"></a>**ProcODT** | Processor On-Die Termination | Параметр терминации со стороны процессора/контроллера памяти. |
 | <a id="rzq"></a>**RZQ** | Calibration Reference Resistor | Опорное сопротивление калибровки, от которого задаются некоторые значения ODT. |
 | <a id="ca-ctl-clk-dq"></a>**CA / CTL / CLK / DQ** | <a id="ca"></a> <a id="ctl"></a> <a id="clk"></a> <a id="dq"></a> Command-Address / Control / Clock / Data | Группы сигналов команд/адреса, управления, тактирования и данных. |
@@ -76,7 +76,7 @@
 |---|---|---|
 | <a id="os"></a>**OS** | Operating System | Операционная система. |
 | <a id="usb"></a>**USB** | Universal Serial Bus | Универсальная последовательная шина для подключения периферии. |
-| <a id="xhci-xhci"></a>**XHCI / xHCI** | eXtensible Host Controller Interface | Стандарт интерфейса контроллера USB 3.x. |
+| <a id="xhci-xhci"></a>**XHCI / xHCI** | <a id="xhci"></a> eXtensible Host Controller Interface | Стандарт интерфейса контроллера USB 3.x. |
 | <a id="isr"></a>**ISR** | Interrupt Service Routine | Обработчик аппаратного прерывания — короткая процедура реакции на событие устройства. |
 | <a id="dpc"></a>**DPC** | Deferred Procedure Call | Отложенный вызов процедуры Windows; позволяет выполнить часть работы после первичного обработчика прерывания. |
 | <a id="msi"></a>**MSI** | Message Signaled Interrupts | Прерывания, передаваемые сообщениями через шину, в отличие от традиционных линий прерываний. |
