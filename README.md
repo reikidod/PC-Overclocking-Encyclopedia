@@ -471,6 +471,8 @@ MemTestHelper рассматривает несколько классов ин�
 | Анализ IC и таймингов | [MemTestHelper DDR4 OC Guide](https://github.com/integralfx/MemTestHelper/blob/oc-guide/DDR4%20OC%20Guide.md) | Методика DDR4, IC, ранги, тайминги и тестирование |
 | Windows tuning | [PC-Tuning by valleyofdoom](https://github.com/valleyofdoom/PC-Tuning) | Подробная методика диагностики Windows, ISR/DPC, USB, периферии и бенчмаркинга |
 | Дополнительный DDR4 guide | [MemTestHelperDDR4Guide](https://github.com/AndrDm/MemTestHelperDDR4Guide) | Дополнительные таблицы и методики настройки памяти |
+| Теория DRAM и PCB | [The RAM Guide](https://github.com/RAMGuide/TheRamGuide-WIP-) | Типы DRAM, IC, PCB, тайминги и платформенные особенности |
+| Анализ потребления RAM | [Process Explorer](https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer) | Просмотр WS Private Bytes для оценки частной памяти процессов |
 
 ---
 
