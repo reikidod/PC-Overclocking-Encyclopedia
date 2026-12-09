@@ -35,5 +35,5 @@ Clock Stretching на AMD и CEP на Intel могут снижать реаль
 ## Источники и техническая документация
 
 - AMD — [Ryzen Master User Guide](https://docs.amd.com/r/en-US/68886-ryzen-master-user-guide/CPU?contentId=ZHHNpH3fA9FExEEipQ4tgQ): параметры Ryzen, телеметрия и Curve Optimizer.
-- Intel — [Intel Extreme Tuning Utility (XTU)](https://www.intel.com/content/www/us/en/download/前/17881/intel-extreme-tuning-utility-intel-xtu.html) и [документация Intel](https://www.intel.com/content/www/us/en/developer/overview.html): контроль параметров и ограничений платформы.
+- Intel — [Intel Extreme Tuning Utility (XTU)](https://www.intel.com/content/www/us/en/download/17881/intel-extreme-tuning-utility-intel-xtu.html) и [документация Intel](https://www.intel.com/content/www/us/en/developer/overview.html): контроль параметров и ограничений платформы.
 - HWiNFO — [официальный сайт](https://www.hwinfo.com/): мониторинг Effective Clock, температур и датчиков.
