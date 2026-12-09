@@ -543,6 +543,10 @@ MemTestHelper рассматривает несколько классов ин�
 - RAMGuide — [TheRamGuide-WIP-](https://github.com/RAMGuide/TheRamGuide-WIP-): базовая теория DRAM, типы микросхем, PCB, тайминги и платформенные особенности.
 - AMD — [Ryzen Master Reference Guide](https://www.amd.com/content/dam/amd/en/documents/products/software-tools/ryzen-master-quick-reference-guide.pdf): терминология управления памятью и рекомендации по соотношению Memory Clock / Fabric Clock для Ryzen 3000.
 - Corsair — [Ryzen 3000 Series Memory Overclocking Guide](https://downloads.corsair.com/Files/Memory/Ryzen3000_MemoryOverclockingGuide_v2.pdf): практическое объяснение MCLK/FCLK и синхронного/асинхронного режимов.
+- AMD — [Curve Optimizer FAQ](https://www.amd.com/content/dam/amd/en/documents/products/software-tools/faq-curve-optimizer.pdf): принцип работы Curve Optimizer и настройка по ядрам.
+- Microsoft — [Interrupt Affinity](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/interrupt-affinity-and-priority), [CPU Sets](https://learn.microsoft.com/en-us/windows/win32/procthread/cpu-sets) и [USB Selective Suspend](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/usb-selective-suspend): документация по управлению прерываниями, привязке потоков и энергосбережению USB.
+- NVIDIA — [System Latency Optimization Guide](https://www.nvidia.com/en-us/geforce/guides/system-latency-optimization-guide/) и [Reflex: render queue](https://www.nvidia.com/en-us/geforce/news/reflex-low-latency-platform/): системная задержка, очередь рендеринга и Reflex.
+- Intel — [Memory Latency Checker](https://www.intel.com/content/www/us/en/developer/articles/tool/intelr-memory-latency-checker.html): режимы измерения задержки и пропускной способности памяти.
 
 Ссылки размещены непосредственно в разделах рядом с соответствующими утверждениями и методиками. Материалы сообщества отражают практический опыт авторов и не заменяют спецификации производителей. Проверяйте числовые рекомендации на конкретном оборудовании.
 
